@@ -1,0 +1,345 @@
+{
+  "archiveBlob": "0dc23ed1fda772b6e7f1dad9a6ff065ae6226365",
+  "archiveOpeningYear": 2126,
+  "kind": "structural declarations; actual archive year; remaining inputs synthetic; not literary validation",
+  "count": 28,
+  "passed": 28,
+  "results": [
+    {
+      "name": "architecture-only",
+      "expected": {
+        "status": "non_manuscript",
+        "reason": "scope"
+      },
+      "actual": {
+        "status": "non_manuscript",
+        "reason": "scope"
+      },
+      "pass": true
+    },
+    {
+      "name": "research-only",
+      "expected": {
+        "status": "non_manuscript",
+        "reason": "scope"
+      },
+      "actual": {
+        "status": "non_manuscript",
+        "reason": "scope"
+      },
+      "pass": true
+    },
+    {
+      "name": "unknown-mode",
+      "expected": {
+        "status": "blocked",
+        "reason": "invalid_mode"
+      },
+      "actual": {
+        "status": "blocked",
+        "reason": "invalid_mode"
+      },
+      "pass": true
+    },
+    {
+      "name": "rejected-second-opening",
+      "expected": {
+        "status": "blocked",
+        "reason": "author_rejection"
+      },
+      "actual": {
+        "status": "blocked",
+        "reason": "author_rejection"
+      },
+      "pass": true
+    },
+    {
+      "name": "architecture-unaccepted",
+      "expected": {
+        "status": "blocked",
+        "reason": "architecture_or_authorization"
+      },
+      "actual": {
+        "status": "blocked",
+        "reason": "architecture_or_authorization"
+      },
+      "pass": true
+    },
+    {
+      "name": "manuscript-not-authorized",
+      "expected": {
+        "status": "blocked",
+        "reason": "architecture_or_authorization"
+      },
+      "actual": {
+        "status": "blocked",
+        "reason": "architecture_or_authorization"
+      },
+      "pass": true
+    },
+    {
+      "name": "missing-resume",
+      "expected": {
+        "status": "repair",
+        "reason": "restore"
+      },
+      "actual": {
+        "status": "repair",
+        "reason": "restore"
+      },
+      "pass": true
+    },
+    {
+      "name": "archived-first-opening",
+      "expected": {
+        "status": "repair",
+        "reason": "historical_start"
+      },
+      "actual": {
+        "status": "repair",
+        "reason": "historical_start"
+      },
+      "pass": true
+    },
+    {
+      "name": "literary-KA-empty",
+      "expected": {
+        "status": "research_due",
+        "reason": "preflight_evidence"
+      },
+      "actual": {
+        "status": "research_due",
+        "reason": "preflight_evidence"
+      },
+      "pass": true
+    },
+    {
+      "name": "temporal-KA-pending",
+      "expected": {
+        "status": "research_due",
+        "reason": "preflight_evidence"
+      },
+      "actual": {
+        "status": "research_due",
+        "reason": "preflight_evidence"
+      },
+      "pass": true
+    },
+    {
+      "name": "missing-conception",
+      "expected": {
+        "status": "research_due",
+        "reason": "preflight_evidence"
+      },
+      "actual": {
+        "status": "research_due",
+        "reason": "preflight_evidence"
+      },
+      "pass": true
+    },
+    {
+      "name": "material-dependency",
+      "expected": {
+        "status": "research_due",
+        "reason": "material_dependency"
+      },
+      "actual": {
+        "status": "research_due",
+        "reason": "material_dependency"
+      },
+      "pass": true
+    },
+    {
+      "name": "rewrite-without-permission",
+      "expected": {
+        "status": "blocked",
+        "reason": "historical_authorization"
+      },
+      "actual": {
+        "status": "blocked",
+        "reason": "historical_authorization"
+      },
+      "pass": true
+    },
+    {
+      "name": "preflight-complete",
+      "expected": {
+        "status": "ready_to_compose",
+        "reason": "preflight_declared"
+      },
+      "actual": {
+        "status": "ready_to_compose",
+        "reason": "preflight_declared"
+      },
+      "pass": true
+    },
+    {
+      "name": "raw-draft",
+      "expected": {
+        "status": "repair",
+        "reason": "missing_or_stale_review"
+      },
+      "actual": {
+        "status": "repair",
+        "reason": "missing_or_stale_review"
+      },
+      "pass": true
+    },
+    {
+      "name": "changed-after-review",
+      "expected": {
+        "status": "repair",
+        "reason": "missing_or_stale_review"
+      },
+      "actual": {
+        "status": "repair",
+        "reason": "missing_or_stale_review"
+      },
+      "pass": true
+    },
+    {
+      "name": "stale-review-base",
+      "expected": {
+        "status": "repair",
+        "reason": "missing_or_stale_review"
+      },
+      "actual": {
+        "status": "repair",
+        "reason": "missing_or_stale_review"
+      },
+      "pass": true
+    },
+    {
+      "name": "literary-failure",
+      "expected": {
+        "status": "repair",
+        "reason": "unresolved_review"
+      },
+      "actual": {
+        "status": "repair",
+        "reason": "unresolved_review"
+      },
+      "pass": true
+    },
+    {
+      "name": "consistency-failure",
+      "expected": {
+        "status": "repair",
+        "reason": "unresolved_review"
+      },
+      "actual": {
+        "status": "repair",
+        "reason": "unresolved_review"
+      },
+      "pass": true
+    },
+    {
+      "name": "blocking-issue",
+      "expected": {
+        "status": "repair",
+        "reason": "unresolved_review"
+      },
+      "actual": {
+        "status": "repair",
+        "reason": "unresolved_review"
+      },
+      "pass": true
+    },
+    {
+      "name": "missing-state-delta",
+      "expected": {
+        "status": "repair",
+        "reason": "state_delta"
+      },
+      "actual": {
+        "status": "repair",
+        "reason": "state_delta"
+      },
+      "pass": true
+    },
+    {
+      "name": "reviewed-not-committed",
+      "expected": {
+        "status": "ready_to_checkpoint",
+        "reason": "review_declared"
+      },
+      "actual": {
+        "status": "ready_to_checkpoint",
+        "reason": "review_declared"
+      },
+      "pass": true
+    },
+    {
+      "name": "unverified-remote",
+      "expected": {
+        "status": "checkpoint_due",
+        "reason": "remote_unverified"
+      },
+      "actual": {
+        "status": "checkpoint_due",
+        "reason": "remote_unverified"
+      },
+      "pass": true
+    },
+    {
+      "name": "wrong-remote-version",
+      "expected": {
+        "status": "checkpoint_due",
+        "reason": "remote_unverified"
+      },
+      "actual": {
+        "status": "checkpoint_due",
+        "reason": "remote_unverified"
+      },
+      "pass": true
+    },
+    {
+      "name": "structural-candidate",
+      "expected": {
+        "status": "reviewed_candidate",
+        "reason": "structural_gate_passed"
+      },
+      "actual": {
+        "status": "reviewed_candidate",
+        "reason": "structural_gate_passed"
+      },
+      "pass": true
+    },
+    {
+      "name": "adoption-without-author",
+      "expected": {
+        "status": "blocked",
+        "reason": "adoption_authorization"
+      },
+      "actual": {
+        "status": "blocked",
+        "reason": "adoption_authorization"
+      },
+      "pass": true
+    },
+    {
+      "name": "wrong-adoption-target",
+      "expected": {
+        "status": "blocked",
+        "reason": "adoption_target"
+      },
+      "actual": {
+        "status": "blocked",
+        "reason": "adoption_target"
+      },
+      "pass": true
+    },
+    {
+      "name": "authorized-adoption",
+      "expected": {
+        "status": "adopted_declared",
+        "reason": "structural_gate_passed"
+      },
+      "actual": {
+        "status": "adopted_declared",
+        "reason": "structural_gate_passed"
+      },
+      "pass": true
+    }
+  ]
+}

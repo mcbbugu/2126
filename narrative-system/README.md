@@ -1,6 +1,6 @@
-# Narrative System 0.2 · 与小说共同生长
+# Narrative System 0.3 · 与小说共同生长
 
-状态：作者否决两个开篇后重置（NS-RESET / LKA-01，有界试行）。本规范为创作执行契约，不是已实现的引擎，也不是全书大纲。上游固定输入 [PTS 0.5.4](https://github.com/mcbbugu/explorability-of-existence/blob/a79334cc4a3803e3922909016d8df8263faa9534/thought-system/README.md)、[CCP 2.0](https://github.com/mcbbugu/explorability-of-existence/blob/a79334cc4a3803e3922909016d8df8263faa9534/thought-system/context-continuity.md)、[五级函数](https://github.com/mcbbugu/explorability-of-existence/blob/a79334cc4a3803e3922909016d8df8263faa9534/thought-system/structure-functions.md)。每次恢复核最新 main 与相关差异；不擅改上游。
+状态：NS-FN-01，架构先行 / 待作者验收 / 暂停正文创作。**每次运行遵守 [NarrativeFn 完整执行契约](FUNCTION.md)**；0.2文学与时代KA等有效规定在下文保留。与旧运行概述冲突时以 FUNCTION.md 的模式、前置条件、审查及交付门槛为准。本规范为创作执行契约，不是已实现的引擎，也不是全书大纲。上游固定输入 [PTS 0.5.4](https://github.com/mcbbugu/explorability-of-existence/blob/a79334cc4a3803e3922909016d8df8263faa9534/thought-system/README.md)、[CCP 2.0](https://github.com/mcbbugu/explorability-of-existence/blob/a79334cc4a3803e3922909016d8df8263faa9534/thought-system/context-continuity.md)、[五级函数](https://github.com/mcbbugu/explorability-of-existence/blob/a79334cc4a3803e3922909016d8df8263faa9534/thought-system/structure-functions.md)。每次恢复核最新 main 与相关差异；不擅改上游。
 
 ## 一、继承与适配
 
