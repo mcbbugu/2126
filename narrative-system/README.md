@@ -1,6 +1,6 @@
-# Narrative System 0.3 · 与小说共同生长
+# Narrative System 0.4 · 与小说共同生长
 
-状态：NS-FN-01，架构先行 / 待作者验收 / 暂停正文创作。**每次运行遵守 [NarrativeFn 完整执行契约](FUNCTION.md)**；0.2文学与时代KA等有效规定在下文保留。与旧运行概述冲突时以 FUNCTION.md 的模式、前置条件、审查及交付门槛为准。本规范为创作执行契约，不是已实现的引擎，也不是全书大纲。上游固定输入 [PTS 0.5.4](https://github.com/mcbbugu/explorability-of-existence/blob/a79334cc4a3803e3922909016d8df8263faa9534/thought-system/README.md)、[CCP 2.0](https://github.com/mcbbugu/explorability-of-existence/blob/a79334cc4a3803e3922909016d8df8263faa9534/thought-system/context-continuity.md)、[五级函数](https://github.com/mcbbugu/explorability-of-existence/blob/a79334cc4a3803e3922909016d8df8263faa9534/thought-system/structure-functions.md)。每次恢复核最新 main 与相关差异；不擅改上游。
+状态：NS-FN-02，设计终验有界完成 / 待作者启用 / 暂停正文创作。**每次运行遵守 [NarrativeFn 完整执行契约](FUNCTION.md)**；0.2文学与时代KA等有效规定在下文保留。与旧运行概述冲突时以 FUNCTION.md 的模式、前置条件、审查及交付门槛为准。本规范为创作执行契约，不是已实现的引擎，也不是全书大纲。上游固定输入 [PTS 0.5.4](https://github.com/mcbbugu/explorability-of-existence/blob/a79334cc4a3803e3922909016d8df8263faa9534/thought-system/README.md)、[CCP 2.0](https://github.com/mcbbugu/explorability-of-existence/blob/a79334cc4a3803e3922909016d8df8263faa9534/thought-system/context-continuity.md)、[五级函数](https://github.com/mcbbugu/explorability-of-existence/blob/a79334cc4a3803e3922909016d8df8263faa9534/thought-system/structure-functions.md)。每次恢复核最新 main 与相关差异；不擅改上游。
 
 ## 一、继承与适配
 
@@ -41,6 +41,8 @@
 严格区分现实已验证事实、现实研究假设、有据未来推演、小说已发生虚构历史（含工作候选/正式采纳）、尚未确定未来情景。角色所知/相信/听说与全局状态分开，勿让2026人物预知之后研究。现实新成果优先更新未采用情景；已写历史需检查独立因果、受影响依赖及修订授权，不自动回写。此次作者明确要求重写，两个被否决的开篇不再约束当前世界，不授权未来擅自改已采纳历史。
 
 纵向从前沿、原型、制造/实验、成本、部署、扩散、反馈及失败推演技术与制度；横向核同代能源/材料、经济、社会/家庭、文化/心理等相互影响。AI科研加速不能直接推出所有领域同步加速，长寿技术与其普及、人口及家庭/制度后果分别推演；其他领域同理。重要时代转折前以真实依赖定位上一状态、前因、同期反馈、限制、竞争路径及人物可感的变化，不以每场解释全世界为目的。以原有世界状态、人物、研究与RESUME持久化，不另造历史函数。多尺度：Paragraph/Section核时点与角色知识；Chapter核变迁及生活后果；Part核跨时代/代际因果；Book核百年历史与文学整体。AR以实际问题触发，暂无真实长期效果证据。
+
+**NS 0.4 转化补强：** [FUNCTION §4/5](FUNCTION.md)规定研究定位→方法与边界→创作选择→实际文本复验，[LKA-02](../research/LKA-02.md)已在旧材料中执行有界对照。不是额外模块，也不规定每段生产日志。无正式正文或独立文学效果证据；[AR-NS04](reviews/AR-NS04.md)记录准备边界。
 
 ## 三、多尺度职责
 

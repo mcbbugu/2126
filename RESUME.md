@@ -1,11 +1,11 @@
 # RESUME · 2126 固定恢复入口
 
-NS-FN-01：architecture_ready_candidate / architecture_locked / no_active_manuscript。作者明确先搭架构，复用哲学写书PTS，在小说架构内完成每次创作函数的前置研究、生成、递归审查、修订与交付；本次“开始吧”启动搭建，不启动新正文。输入main e0ebf7ea10f6fa6167b3c636ececea0e977ddef0；实查上游 PTS 0.5.4 / CCP 2.0 main a79334cc4a3803e3922909016d8df8263faa9534。
+NS-FN-02：architecture_ready_for_pilot_candidate / architecture_locked / no_active_manuscript。输入main 342f60ba57fa4769663428e210c57a35c2319345；实际核上游 PTS 0.5.4 / CCP 2.0 main a79334cc4a3803e3922909016d8df8263faa9534。作者要求先搭架构，再通过统一函数创作；本轮“继续继续”承接架构终验，不解释为正文授权。
 
-[NS 0.3](narrative-system/README.md) · [NarrativeFn](narrative-system/FUNCTION.md) 为统一运行契约；[AR-NS03](narrative-system/reviews/AR-NS03.md) 核文学与一致性分离、2022/2023生成框架、2025/2026分层与一致性、文学评估及读者体验研究摘要。实际回读旧稿、以真实反馈和旧时间锚作回归；小型结构 gate 与测试 28/28 匹配，非文学自动化或独立评价。未生成第三稿、未改世界/人物、未采纳/发布。旧U001归档保持原blob，R2仅会话且未写入仓库。文学研究[LKA-01](research/LKA-01.md)及非正文试验不构成活动历史。
+[NS 0.4](narrative-system/README.md) · [NarrativeFn](narrative-system/FUNCTION.md) · [设计终验 AR-NS04](narrative-system/reviews/AR-NS04.md)。本轮[LKA-02](research/LKA-02.md)实际细读红楼梦第三回、孔乙己、Wells两部小说相关原文，核2025/2026会议论文摘要，以固定旧文本三种局部删减考察方法适用/不适用、保留和开放选择；12/12项精确字符检查通过，非文学效果测试。原0.3 gate及28项历史结构测试未修改、未重跑。将研究→构思→最终文本审查的实际关联纳入现有§4/5，无独立模块。未写第三稿、未改世界/人物、旧U001归档原blob、R2未上传，不发布、不改其他书。完整长篇、读者效果、独立风格、具体首场景的时代KA仍待真实试行。
 
 ## 下一有效任务
 
-先核实际HEAD、上游版本、最新作者决定、NarrativeFn 与审查记录。当前只允许 architecture/research；下一步针对首次正式创作的前置文学KA作有界架构终验（实际原作阅读→可迁移方法→创作选择→可定位文学审查），确认初始输入和执行出口是否可用，必要时AR修复；不得以研究条目数量、结构断言或自评证明成熟。作者明确确认架构可用并启动创作后，才进入 compose：从2026真实世界出发沿百年演化抵达2126，持续时代KA，纵横因果、五类状态、姓名好记、自然中文、涌现式大纲及全部原有效规定。后续正常续写继承授权，不重复请求；每次实际创作必须通过完整函数，未经审查的初稿不交付。无充分研究或文学缺陷返回相应阶段，不凑正文。
+架构具备启动有界真实创作试行的设计条件，待作者明确确认启用架构并开始创作。只说“继续”按当前模式处理；无新的实际架构缺口不重复研究或增加机制，可直接报告待启动边界。作者明确启动后，先从真实2026时代条件进行针对性Temporal KA、原作文学KA和方法转化，探索不受被否决故事约束的独立创作方案，再执行完整 NarrativeFn，只有最终内部审查及持久化远端复验通过的稿件才以候选交付。不得直接输出初稿；发现失败返回相关步骤。百年历史连续性、开放世界演化、好记有辨识度的姓名、自然中文、人物自主、涌现式大纲与原有效规则继续生效。正常续写继承作者启动授权，不每批重复确认。后续AR由实际问题触发，不为了架构而架构。
 
-固定恢复：继续《2126》，读取 mcbbugu/2126 最新main、RESUME、narrative-system/FUNCTION.md、README、世界/人物、必要研究/正文，查 mcbbugu/explorability-of-existence 最新main相关PTS与CCP。按CCP 2.0恢复，实际核已完成工作；每个有效单元原子提交与远端复验后及重型操作前选择continue/narrow/handoff。实际容量未知，不编造数字；必要时提供完整交接。遵守活动模式、作者授权和不改其他著作/不擅自发布。
+固定恢复：继续《2126》，读 mcbbugu/2126 最新main、RESUME、narrative-system/FUNCTION.md、README、世界/人物、必要研究/正文，查 mcbbugu/explorability-of-existence 最新main相关PTS与CCP。按CCP 2.0恢复，核已完成任务；每个有效单元原子提交、远端复验后及下一重型操作前实际选择continue/narrow/handoff。真实容量未知，不编造数字；必要时输出完整交接。不得改其他书或擅自发布。

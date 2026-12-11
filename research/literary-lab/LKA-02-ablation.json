@@ -1,0 +1,62 @@
+{
+  "baseline": "342f60ba57fa4769663428e210c57a35c2319345",
+  "kind": "non-manuscript ablation; exact reversible text deletions; no literary scores",
+  "checksPassed": 12,
+  "checksTotal": 12,
+  "trials": [
+    {
+      "id": "T1-wind-bell",
+      "path": "novel/archive/001-last-ferry.md",
+      "remove": "许葭小时候觉得那些风铃很吵。夏天睡午觉的时候，风从江面吹过来，叮叮当当，一下午都不肯停。\n\n如今她经过修鞋铺，反倒站了一会儿。\n\n",
+      "purpose": "检验删除感知与回忆的对照是否损失地方依恋。",
+      "decision": "retain_for_lab",
+      "limit": "删除还省去一次停步动作；不是严格只改变语言的对照。",
+      "blob": "0dc23ed1fda772b6e7f1dad9a6ff065ae6226365",
+      "startUtf16": 306,
+      "removedUtf16": 65,
+      "removedHan": 54,
+      "checks": {
+        "unique": true,
+        "forwardExact": true,
+        "reverseExact": true,
+        "outsideUnchanged": true
+      }
+    },
+    {
+      "id": "T2-memory",
+      "path": "research/literary-lab/LKA-01-probe.md",
+      "remove": "孟兰在旁边站着，看屏幕上一排放大的铝盖，渐渐想起一件事。前年有个姑娘离职，走的时候还特地来问她，能不能把那把磨得很顺手的小锉刀带走。\n\n她那时没同意。厂里的东西，怎么能拿走呢？",
+      "purpose": "检验额外回忆是否已获得独立叙事职责，或只是暗示一个作者想证明的寓意。",
+      "decision": "open_choice",
+      "limit": "删除会改变A的局部结尾及人物记忆；锉刀的后续回报未知，不能据此否定慢节奏铺垫。",
+      "blob": "6f5b77e4fa7ed1286edbabe9cd0d1feff7fc5fb1",
+      "startUtf16": 420,
+      "removedUtf16": 88,
+      "removedHan": 77,
+      "checks": {
+        "unique": true,
+        "forwardExact": true,
+        "reverseExact": true,
+        "outsideUnchanged": true
+      }
+    },
+    {
+      "id": "T3-voice",
+      "path": "research/literary-lab/LKA-01-probe.md",
+      "remove": "现在还真管起人来了。",
+      "purpose": "检验省去解释性语句是否反而丢失人物自己的评价口吻。",
+      "decision": "retain_for_lab",
+      "limit": "如果叙述声音与人物知识的界线在全段不清楚，仍须处理；局部保留非普遍判决。",
+      "blob": "6f5b77e4fa7ed1286edbabe9cd0d1feff7fc5fb1",
+      "startUtf16": 768,
+      "removedUtf16": 10,
+      "removedHan": 9,
+      "checks": {
+        "unique": true,
+        "forwardExact": true,
+        "reverseExact": true,
+        "outsideUnchanged": true
+      }
+    }
+  ]
+}
