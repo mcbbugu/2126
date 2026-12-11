@@ -6,8 +6,9 @@
 
 ## 当前阶段
 
-作者要求重新开始，并否决第二次开篇的文学性。当前无活动正文。按作者最新要求，已完成小说创作函数的有界设计终验，待作者启用并启动首次试行；暂不写新正文。
-- [Narrative System 0.4](narrative-system/README.md) · [NarrativeFn 执行契约](narrative-system/FUNCTION.md) · [架构审查与结构测试](narrative-system/reviews/AR-NS03.md)：继承 PTS，当前仅架构/研究模式；[设计终验](narrative-system/reviews/AR-NS04.md)。
+作者确认启用 NS 0.4，启动首次真实创作试行。当前活动工作候选为2026年的开篇《试音》，未正式采纳。旧两次开篇仍退出活动叙事。
+- [Narrative System 0.4](narrative-system/README.md) · [NarrativeFn 执行契约](narrative-system/FUNCTION.md) · [架构审查与结构测试](narrative-system/reviews/AR-NS03.md)：继承 PTS，当前 compose 试行；[设计终验](narrative-system/reviews/AR-NS04.md)。
+- [U001 开篇《试音》](novel/candidates/001-trial-voice.md) · [本轮KA](research/U001/KA.md) · [内部审查](research/U001/REVIEW.md)。
 - [LKA-02 文学方法转化](research/LKA-02.md)；[LKA-01 前置文学研究](research/LKA-01.md)；[非正文文字实验](research/literary-lab/LKA-01-probe.md)。
 - [世界状态](world/STATE.md)、[人物](characters/STATE.md)、[恢复入口](RESUME.md)。
 - [历史开篇《最后一班渡船》](novel/archive/001-last-ferry.md)：退出叙事，不约束未来。第二稿《孟兰的饭盒》被作者否决且会话中断前未提交，不补发。

@@ -1,11 +1,9 @@
 # RESUME · 2126 固定恢复入口
 
-NS-FN-02：architecture_ready_for_pilot_candidate / architecture_locked / no_active_manuscript。输入main 342f60ba57fa4769663428e210c57a35c2319345；实际核上游 PTS 0.5.4 / CCP 2.0 main a79334cc4a3803e3922909016d8df8263faa9534。作者要求先搭架构，再通过统一函数创作；本轮“继续继续”承接架构终验，不解释为正文授权。
+NS-FN-02 / U001：compose pilot / reviewed_candidate（远端核验前不得报告已完成）/ author_review_pending。输入 main a05b3251bb4c02bcb473d31360ee45bbcd51a883；实核上游 PTS 0.5.4 / CCP 2.0 main a79334cc4a3803e3922909016d8df8263faa9534。作者在明确待启用提示后回复“好的，继续”，按相邻语境确认启用 NS 0.4 和首次创作试行；非正文采纳/发布授权。后续正常续写继承启动授权，不每批重复询问。旧两稿及非正文试验不进入活动历史。
 
-[NS 0.4](narrative-system/README.md) · [NarrativeFn](narrative-system/FUNCTION.md) · [设计终验 AR-NS04](narrative-system/reviews/AR-NS04.md)。本轮[LKA-02](research/LKA-02.md)实际细读红楼梦第三回、孔乙己、Wells两部小说相关原文，核2025/2026会议论文摘要，以固定旧文本三种局部删减考察方法适用/不适用、保留和开放选择；12/12项精确字符检查通过，非文学效果测试。原0.3 gate及28项历史结构测试未修改、未重跑。将研究→构思→最终文本审查的实际关联纳入现有§4/5，无独立模块。未写第三稿、未改世界/人物、旧U001归档原blob、R2未上传，不发布、不改其他书。完整长篇、读者效果、独立风格、具体首场景的时代KA仍待真实试行。
+[《试音》开篇候选](novel/candidates/001-trial-voice.md)，1904个Han字符（含标题），不是已完成第一章。 [前置KA/ODC及实际构思比较](research/U001/KA.md) · [内部审查](research/U001/REVIEW.md) · [九处实际修订记录](research/U001/U001-revisions.json)。[世界与事件](world/STATE.md) · [人物](characters/STATE.md)。2026年11月杭州，桑宁为即将做全喉切除的父亲试用本地合成声音；得知父亲续租并安排小冯继续经营维修店，原定照护安排尚未解决。父亲用现有原声先向客户留言，随后自己尝试文字输入；末段他拉桑宁袖子，请她先教自己打完。新稿未正式采纳，不擅自发布。内审及字符串核验非独立文学效果、实际医学或模型验证。现有架构无新增模块。
 
-## 下一有效任务
+## 下一任务
 
-架构具备启动有界真实创作试行的设计条件，待作者明确确认启用架构并开始创作。只说“继续”按当前模式处理；无新的实际架构缺口不重复研究或增加机制，可直接报告待启动边界。作者明确启动后，先从真实2026时代条件进行针对性Temporal KA、原作文学KA和方法转化，探索不受被否决故事约束的独立创作方案，再执行完整 NarrativeFn，只有最终内部审查及持久化远端复验通过的稿件才以候选交付。不得直接输出初稿；发现失败返回相关步骤。百年历史连续性、开放世界演化、好记有辨识度的姓名、自然中文、人物自主、涌现式大纲与原有效规则继续生效。正常续写继承作者启动授权，不每批重复确认。后续AR由实际问题触发，不为了架构而架构。
-
-固定恢复：继续《2126》，读 mcbbugu/2126 最新main、RESUME、narrative-system/FUNCTION.md、README、世界/人物、必要研究/正文，查 mcbbugu/explorability-of-existence 最新main相关PTS与CCP。按CCP 2.0恢复，核已完成任务；每个有效单元原子提交、远端复验后及下一重型操作前实际选择continue/narrow/handoff。真实容量未知，不编造数字；必要时输出完整交接。不得改其他书或擅自发布。
+核实际远端HEAD和最新作者反馈；若否决，按具体文学问题回到构思/KA/修订，不默认继续该故事。若要求继续，恢复当前候选及真实下一行动，按 NarrativeFn 完整调用，先做必要增量文学与时代KA；自然推进或合理切换视角，不预设全书主线、人物命运及技术发展日历。允许非即时情节回报；勿让配音与身体成为全书唯一议题，随历史展开不同领域相互作用。未经明确采纳不进入正式阅读清单。每个有效单元按CCP §3.1在原子提交及远端复验后实际决定continue/narrow/handoff；容量未知不编造数字。固定恢复：读 mcbbugu/2126 最新main、RESUME、narrative-system/FUNCTION.md、README、当前正文及人物/世界/必要研究，核 mcbbugu/explorability-of-existence 最新main与有关PTS契约；从实际检查点继续，其他作品不改、不擅自发布。
